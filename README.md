@@ -1,16 +1,13 @@
-## Hi there 👋
+# Lilian Ofuonye
 
-<!--
-**Lilian-Ofuonye/Lilian-Ofuonye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analytics | Business Intelligence | Data Science**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a data professional with experience in data analysis, business intelligence, performance monitoring, data management and predictive modelling.
+
+Currently pursuing an MSc in Data Science and Artificial Intelligence at Leeds Trinity University, I combine industry experience with technical skills in Power BI, Python, SQL and Excel to transform data into actionable insights.
+
+My professional interests span data analytics, healthcare analytics, data governance, data quality and responsible AI.
+
+I am committed to developing reliable, reproducible and well-documented analytical solutions that support evidence-based decision-making.
